@@ -20,7 +20,7 @@ const noIconColor = "NONE"
 //   - Navigation and sorting (Directory, Search, SortAsc, SortDesc)
 func InitIcon(nerdfont bool, directoryIconColor string) {
 	// Make sure that these alternatives are ASCII characters only.
-	// Dont place any special unicode characters here.
+		// Don't place any special Unicode characters here.
 	if !nerdfont {
 		// When nerdfont is disabled, we use simple ASCII characters
 		// Space is set to empty string because we don't need special spacing
