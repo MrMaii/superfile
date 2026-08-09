@@ -171,7 +171,7 @@ After you install superfile, you can go [here](https://superfile.dev/getting-sta
 
 ## Hotkeys
 
-> [!WARNING] If you are vim/nvim user please change your default hotkeys config to vim version!
+> [!WARNING] If you are a vim/nvim user, please change your default hotkeys config to the vim version!
 
 [**Click me to see the hotkey wiki**](https://superfile.dev/configure/custom-hotkeys/)
 
