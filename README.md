@@ -197,7 +197,7 @@ If you want to inspect the script, see : [uninstall.sh](./website/public/uninsta
 
 ### Windows
 
-To uninstall superfile on Windows, use this powershell script.
+To uninstall superfile on Windows, use this PowerShell script.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -Command "Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://superfile.dev/uninstall.ps1'))"
