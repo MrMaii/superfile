@@ -213,7 +213,7 @@ If you want to contribute please follow the [contribution guide](./CONTRIBUTING.
 
 ### Support
 
-- a Star on my GitHub repository would be nice 🌟
+- A star on the GitHub repository would be appreciated 🌟
 - You can buy a coffee for me 💖
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G2G1JEGGC)
