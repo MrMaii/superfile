@@ -107,7 +107,7 @@ You can build the source code yourself by using these steps:
 
 **Requirements**
 
-- [golang](https://go.dev/doc/install)
+- [Go](https://go.dev/doc/install)
 
 **Build Steps**
 
