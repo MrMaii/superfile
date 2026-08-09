@@ -73,7 +73,7 @@
 bash -c "$(curl -sLo- https://superfile.dev/install.sh)"
 ```
 
-If you want to inspect the script, see : [install.sh](./website/public/install.sh)
+If you want to inspect the script, see: [install.sh](./website/public/install.sh)
 
 ### Windows
 
@@ -83,7 +83,7 @@ If you want to inspect the script, see : [install.sh](./website/public/install.s
 powershell -ExecutionPolicy Bypass -Command "Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://superfile.dev/install.ps1'))"
 ```
 
-If you want to inspect the script, see : [install.ps1](./website/public/install.ps1)
+If you want to inspect the script, see: [install.ps1](./website/public/install.ps1)
 
 #### [Winget](https://winget.run/)
 
@@ -193,7 +193,7 @@ You can turn this off, by setting `auto_check_update` to false in superfile conf
 bash -c "$(curl -sLo- https://superfile.dev/uninstall.sh)"
 ```
 
-If you want to inspect the script, see : [uninstall.sh](./website/public/uninstall.sh)
+If you want to inspect the script, see: [uninstall.sh](./website/public/uninstall.sh)
 
 ### Windows
 
