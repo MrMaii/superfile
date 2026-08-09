@@ -39,7 +39,7 @@ Before starting, make sure the theme you want to add doesn’t already exist.
 4. When ready, submit a pull request
 5. To ensure the theme looks consistent and functions properly, please include the following screenshots in your PR:
 - Full view of superfile (Including sidebar, file previewer, process panel, metadata panel, and clipboard panel )
-    - Make sure that file previewer is non empty, process panel has at least one process, and clipboard has at least one entry
+    - Make sure that the file previewer is non-empty, the process panel has at least one process, and the clipboard has at least one entry
 - Add a screenshot of these individual panel being focused (To make sure border focus color is good)
     - Sidebar
     - Process panel
@@ -52,7 +52,7 @@ Before starting, make sure the theme you want to add doesn’t already exist.
 
 - Full view of superfile (Including sidebar, file previewer, process panel, metadata panel, and clipboard panel)
 
-  - Make sure that file previewer is non empty, process panel has at least one process, and clipboard has at least one entry
+  - Make sure that the file previewer is non-empty, the process panel has at least one process, and the clipboard has at least one entry
 
   ![Full view of superfile](website/src/assets/contributing/theme-example/1.png)
 
