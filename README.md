@@ -38,7 +38,7 @@
 - [Installation](#installation)
   - [macOS and Linux](#macos-and-linux)
   - [Windows](#windows)
-    - [Powershell](#powershell)
+    - [PowerShell](#powershell)
     - [Winget](#winget)
     - [Scoop](#scoop)
   - [More installation methods](#more-installation-methods)
@@ -77,7 +77,7 @@ If you want to inspect the script, see : [install.sh](./website/public/install.s
 
 ### Windows
 
-#### Powershell
+#### PowerShell
 
 ```powershell
 powershell -ExecutionPolicy Bypass -Command "Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://superfile.dev/install.ps1'))"
