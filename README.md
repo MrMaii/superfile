@@ -99,7 +99,7 @@ scoop install superfile
 
 ### More installation methods
 
-[Click me to check on how to install](https://superfile.dev/getting-started/installation/)
+[See the installation methods](https://superfile.dev/getting-started/installation/)
 
 ## Build
 
