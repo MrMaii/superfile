@@ -205,7 +205,7 @@ powershell -ExecutionPolicy Bypass -Command "Invoke-Expression ((New-Object Syst
 
 ## Contributing
 
-If you want to contribute please follow the [contribution guide](./CONTRIBUTING.md)
+If you want to contribute, please follow the [contribution guide](./CONTRIBUTING.md)
 
 [**Click me to see changelog**](https://superfile.dev/changelog)
 
