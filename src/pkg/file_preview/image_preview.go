@@ -173,6 +173,6 @@ func (p *ImagePreviewer) ImagePreviewWithRenderer(path string, maxWidth int, max
 		render, err := p.ANSIRenderer(img, defaultBGColor, maxWidth, maxHeight)
 		return render, "", err
 	default:
-		return "", "", fmt.Errorf("invalid renderer : %v", renderer)
+		return "", "", fmt.Errorf("invalid renderer: %v", renderer)
 	}
 }
