@@ -58,7 +58,7 @@ func (g *VideoGenerator) generateThumbnail(inputPath string, outputPathWithoutEx
 
 	err := ffmpeg.Run()
 	if err != nil {
-		return "", fmt.Errorf("error generating video thumbnail, outputPath: %s : %w", outputPath, err)
+		return "", fmt.Errorf("error generating video thumbnail at %s: %w", outputPath, err)
 	}
 
 	return outputPath, nil
@@ -93,7 +93,7 @@ func (g *pdfGenerator) generateThumbnail(inputPath string, outputPathWithoutExt 
 
 	err := pdftoppm.Run()
 	if err != nil {
-		return "", fmt.Errorf("error generating pdf thumbnail, outputPath: %s : %w",
+		return "", fmt.Errorf("error generating pdf thumbnail at %s: %w",
 			outputPath, err)
 	}
 
@@ -133,7 +133,7 @@ func (g *psGenerator) generateThumbnail(inputPath string, outputPathWithoutExt s
 
 	err := gs.Run()
 	if err != nil {
-		return "", fmt.Errorf("error generating ps thumbnail, outputPath: %s : %w",
+		return "", fmt.Errorf("error generating ps thumbnail at %s: %w",
 			outputPath, err)
 	}
 
