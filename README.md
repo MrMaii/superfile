@@ -179,7 +179,7 @@ After you install superfile, you can go [here](https://superfile.dev/getting-sta
 
 We have an auto update functionality, that fetches superfile's latest released version from github (if last timestamp of last version check was less than 24 hours) and prints a prompt to user, if there is a newer version available.
 
-You can turn this off, by setting `auto_check_update` to false in superfile config. [**Click me to see the config wiki**](https://superfile.dev/configure/superfile-config/)
+You can turn this off by setting `auto_check_update` to false in the superfile config. [**Click me to see the config wiki**](https://superfile.dev/configure/superfile-config/)
 
 ## Troubleshooting
 
