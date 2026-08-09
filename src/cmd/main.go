@@ -43,7 +43,7 @@ func Run(content embed.FS) {
 			{
 				Name:    "path-list",
 				Aliases: []string{"pl"},
-				Usage:   "Print the path to the configuration and directory",
+				Usage:   "Print paths to configuration files and directories",
 				Action: func(_ context.Context, c *cli.Command) error {
 					if c.Bool("lastdir-file") {
 						fmt.Println(variable.LastDirFile)
@@ -74,7 +74,7 @@ func Run(content embed.FS) {
 					&cli.BoolFlag{
 						Name:    "lastdir-file",
 						Aliases: []string{"ld"},
-						Usage:   "Print path to lastdir file (Where last dir is written when cd_on_quit config is true)",
+						Usage:   "Print the path to the lastdir file (where the last directory is written when cd_on_quit is true)",
 						Value:   false,
 					},
 				},
